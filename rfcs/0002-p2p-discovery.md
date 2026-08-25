@@ -1,10 +1,14 @@
 # RFC 0002: Local Peer Discovery
 
-**Status:** Draft
-**Scope:** the `@comapeo/core-react-native` discovery layer (a new responsibility — see §6) and the host app's discovery UX
-**Affected repos:** `comapeo-core-react-native`, `comapeo-mobile`, `comapeo-core` (minor — see §14)
-**Tracking issues:** none yet — filled in after acceptance, one per affected repo
-**Related:** [RFC 0001 (private connections)](0001-private-connections.md) · [RFC 0004 (internet sync)](0004-internet-sync.md) · [RFC 0005 (hotspot network formation)](0005-hotspot-network-formation.md) · [rollout plan](../rollout.md)
+- **Status:** Draft
+
+- **Scope:** the `@comapeo/core-react-native` discovery layer (a new responsibility — see §6) and the host app's discovery UX
+
+- **Affected repos:** `comapeo-core-react-native`, `comapeo-mobile`, `comapeo-core` (minor — see §14)
+
+- **Tracking issues:** none yet — filled in after acceptance, one per affected repo
+
+- **Related:** [RFC 0001 (private connections)](0001-private-connections.md) · [RFC 0004 (internet sync)](0004-internet-sync.md) · [RFC 0005 (hotspot network formation)](0005-hotspot-network-formation.md) · [rollout plan](../rollout.md)
 
 ## 1. Summary
 
