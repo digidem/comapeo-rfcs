@@ -1,10 +1,14 @@
 # RFC 0001: Private Connections
 
-**Status:** Draft
-**Scope:** the `@comapeo/core` connection layer, on every transport (LAN TCP and Hyperswarm/DHT)
-**Affected repos:** `comapeo-schema`, `mapeo-crypto`, `comapeo-core`, `comapeo-mobile`, `comapeo-desktop` (no `hypercore` change required — §11)
-**Tracking issues:** none yet — filled in after acceptance, one per affected repo
-**Related:** [RFC 0002 (local peer discovery)](0002-p2p-discovery.md) · [RFC 0004 (internet sync)](0004-internet-sync.md) · [RFC 0003 (per-project device identity, exploratory)](0003-per-project-device-identity.md) · [RFC 0006 (public identifiers and key hygiene)](0006-public-identifiers.md) · [rollout plan](../rollout.md)
+- **Status:** Draft
+
+- **Scope:** the `@comapeo/core` connection layer, on every transport (LAN TCP and Hyperswarm/DHT)
+
+- **Affected repos:** `comapeo-schema`, `mapeo-crypto`, `comapeo-core`, `comapeo-mobile`, `comapeo-desktop` (no `hypercore` change required — §11)
+
+- **Tracking issues:** none yet — filled in after acceptance, one per affected repo
+
+- **Related:** [RFC 0002 (local peer discovery)](0002-p2p-discovery.md) · [RFC 0004 (internet sync)](0004-internet-sync.md) · [RFC 0003 (per-project device identity, exploratory)](0003-per-project-device-identity.md) · [RFC 0006 (public identifiers and key hygiene)](0006-public-identifiers.md) · [rollout plan](../rollout.md)
 
 ## 1. Summary
 
