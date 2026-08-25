@@ -1,10 +1,10 @@
 # RFC NNNN: Title
 
-**Status:** Draft
-**Scope:** which layers or subsystems this touches (e.g. the `@comapeo/core` connection layer; the mobile app's discovery module)
-**Affected repos:** the repos that change (e.g. `comapeo-core`, `comapeo-core-react-native`, `comapeo-mobile`)
-**Tracking issues:** none yet — filled in after acceptance, one per affected repo
-**Related:** links to related RFCs, rollout plans, and issues — or "none"
+- **Status:** Draft
+- **Scope:** which layers or subsystems this touches (e.g. the `@comapeo/core` connection layer; the mobile app's discovery module)
+- **Affected repos:** the repos that change (e.g. `comapeo-core`, `comapeo-core-react-native`, `comapeo-mobile`)
+- **Tracking issues:** none yet — filled in after acceptance, one per affected repo
+- **Related:** links to related RFCs, rollout plans, and issues — or "none"
 
 ## 1. Summary
 
